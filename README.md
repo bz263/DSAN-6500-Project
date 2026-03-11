@@ -1,11 +1,19 @@
 # DSAN-6500-Project
+**Author:** Bo Zhu  
 
 # Multimodal Image–Text Retrieval with Flickr30k
 
-**Author:** Bo Zhu  
-**Course:** DSAN-6500  
-**Project Type:** Individual Project  
-**Modality:** Multimodal (image + text)
+This repository contains my DSAN-6500 individual project on multimodal image–text retrieval using Flickr30k.
+
+## Project Documents
+
+- [Check-In 1](check-in-1.md)
+- [Notebook / EDA Demo](notebooks/main.ipynb)
+
+## Dataset Access
+
+The dataset used in this project was downloaded from:
+- [awsaf49/flickr-dataset](https://github.com/awsaf49/flickr-dataset)
 
 ---
 
@@ -27,6 +35,7 @@ This repository contains:
 ## Problem Framing + Scope
 
 ### Task Definition
+
 This project focuses on two retrieval tasks:
 
 1. **Text-to-Image Retrieval**  
@@ -36,9 +45,11 @@ This project focuses on two retrieval tasks:
    Given an image, retrieve the correct caption from a candidate set.
 
 ### Why This Problem?
+
 Multimodal retrieval is a natural and well-scoped multimodal task because it requires combining information from both vision and language, while still allowing a simple and interpretable baseline.
 
 ### Success Criteria
+
 The project will be considered successful if:
 - the dataset is prepared and documented clearly
 - a working retrieval pipeline is implemented
@@ -47,9 +58,10 @@ The project will be considered successful if:
 - a stronger representation is compared against the initial baseline
 
 ### Scope
+
 To keep the project feasible, this work focuses on:
 - retrieval, not full image caption generation
-- a manageable subset or official split of Flickr30k/Flickr30k Entities
+- the Flickr30k image-caption dataset
 - pretrained feature extractors for the initial baseline
 - nearest-neighbor / similarity-based retrieval before more advanced multimodal models
 
@@ -60,29 +72,17 @@ This scope is realistic for one semester and still leaves room for extension.
 ## Dataset
 
 ### Chosen Dataset
-This project uses **Flickr30k / Flickr30k Entities**, a standard benchmark for image–caption tasks.
 
-### Dataset Description
-Each image is paired with multiple natural-language captions. This makes the dataset suitable for learning and evaluating cross-modal similarity between images and text.
+This project uses a Flickr30k image-caption dataset package containing:
+- an `Images/` folder with image files
+- a `captions.txt` file with image filenames and captions
 
-Possible uses in this project:
-- image-to-text retrieval
-- text-to-image retrieval
-- optional phrase grounding analysis as an extension
+### Dataset Structure
 
-### Source
-- Flickr30k Entities official repository / documentation
-- Original Flickr30k image dataset access page
-
-### Access Instructions
-Because the full dataset is not stored directly in this repository, please download it separately.
-
-1. Download the Flickr30k images from the official Flickr30k access page.
-2. Download the Flickr30k Entities annotations from the official repository.
-3. Place the files in the following structure:
+The dataset is expected in the following location:
 
 ```text
 data/
-  raw/
-    flickr30k_images/
-    flickr30k_entities/
+  flickr30k/
+    Images/
+    captions.txt
