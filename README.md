@@ -8,7 +8,9 @@ This repository contains my DSAN-6500 individual project on multimodal image–t
 ## Project Documents
 
 - [Check-In 1](check-in-1.md)
+- [Check-In 2](check-in-2.md)
 - [Notebook / EDA Demo](notebooks/main.ipynb)
+- [Notebook / Stage 2](notebooks/main_2.ipynb)
 
 ## Dataset Access
 
